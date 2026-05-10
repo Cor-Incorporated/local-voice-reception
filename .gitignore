@@ -50,6 +50,16 @@ data/vectorstore/
 !data/knowledge/.gitkeep
 !data/voice_samples/.gitkeep
 
+# Confidential / customer-specific materials
+docs/*Confidential*
+docs/*confidential*
+docs/*機密*
+docs/*秘密*
+docs/*調査報告書*
+test-results/
+*_調査報告書.*
+*_契約書.*
+
 # Logs
 logs/
 *.log

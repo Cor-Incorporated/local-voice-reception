@@ -162,7 +162,7 @@ class RAGPipeline:
 ```
 
 **ナレッジ形式**:
-- Markdownファイル（WellAIサマリ）
+- Markdownファイル（SampleCorpサマリ）
 - チャンクサイズ: 500文字
 - オーバーラップ: 50文字
 
@@ -258,8 +258,8 @@ terms:
     reading: "タップフォージ"
     priority: high
   
-  - original: "WellAI"
-    reading: "ウェルエーアイ"
+  - original: "SampleCorp"
+    reading: "サンプルコープ"
     priority: high
 
 patterns:
